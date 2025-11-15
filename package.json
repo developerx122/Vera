@@ -1,0 +1,55 @@
+{
+  "name": "@vera-ai/sdk",
+  "version": "1.0.0",
+  "description": "Neural AI agent-based networks for advanced blockchain analysis, pattern recognition, and real-time code optimization.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "tsc -w",
+    "build": "tsc",
+    "test": "npm run test:watch",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint . --ext .ts",
+    "lint:fix": "eslint . --ext .ts --fix",
+    "prepare": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vera-ai/vera-sdk.git"
+  },
+  "keywords": [
+    "ai",
+    "neural-network",
+    "blockchain-analysis",
+    "pattern-recognition",
+    "code-optimization",
+    "solana",
+    "agents",
+    "machine-learning",
+    "typescript",
+    "security-analysis"
+  ],
+  "author": "The VERA Team",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/vera-ai/vera-sdk/issues"
+  },
+  "homepage": "https://github.com/vera-ai/vera-sdk#readme",
+  "dependencies": {
+    "@solana/web3.js": "^1.91.8",
+    "@tensorflow/tfjs-node": "^4.10.0"
+  },
+  "devDependencies": {
+    "@coral-xyz/anchor-cli": "^0.30.0",
+    "@coral-xyz/anchor-lang": "^0.30.0",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.12.12",
+    "@typescript-eslint/eslint-plugin": "^7.9.0",
+    "@typescript-eslint/parser": "^7.9.0",
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  }
+}
